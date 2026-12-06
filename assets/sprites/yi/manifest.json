@@ -1,0 +1,356 @@
+{
+  "character": "Yi (HoHoYee) - Nine Sols",
+  "frame_size": [
+    48,
+    48
+  ],
+  "global_scale": 0.135,
+  "palette_file": "D:\\Evironment\\PixelCook\\palettes\\nine_sols_yi.hex",
+  "outline": "360-dark",
+  "states": [
+    {
+      "state": "Idle",
+      "atlas": "HoHoYee_Idle",
+      "frames": 6,
+      "fps": 8,
+      "sheet": "sheets_48x48/Idle_sheet_48x48.png",
+      "gif": "gifs/Idle_5x.gif"
+    },
+    {
+      "state": "StandingIdle",
+      "atlas": "HoHoYee_Standingidle",
+      "frames": 8,
+      "fps": 8,
+      "sheet": "sheets_48x48/StandingIdle_sheet_48x48.png",
+      "gif": "gifs/StandingIdle_5x.gif"
+    },
+    {
+      "state": "Walk",
+      "atlas": "HoHoYee_walk",
+      "frames": 6,
+      "fps": 8,
+      "sheet": "sheets_48x48/Walk_sheet_48x48.png",
+      "gif": "gifs/Walk_5x.gif"
+    },
+    {
+      "state": "Run",
+      "atlas": "HoHoYee_Run",
+      "frames": 8,
+      "fps": 12,
+      "sheet": "sheets_48x48/Run_sheet_48x48.png",
+      "gif": "gifs/Run_5x.gif"
+    },
+    {
+      "state": "RunStartEnd",
+      "atlas": "HoHoYee_RunStartEnd",
+      "frames": 8,
+      "fps": 12,
+      "sheet": "sheets_48x48/RunStartEnd_sheet_48x48.png",
+      "gif": "gifs/RunStartEnd_5x.gif"
+    },
+    {
+      "state": "TurnAround",
+      "atlas": "HoHoYee_TurnAround",
+      "frames": 5,
+      "fps": 12,
+      "sheet": "sheets_48x48/TurnAround_sheet_48x48.png",
+      "gif": "gifs/TurnAround_5x.gif"
+    },
+    {
+      "state": "Dash",
+      "atlas": "HoHoYee_Dash",
+      "frames": 5,
+      "fps": 14,
+      "sheet": "sheets_48x48/Dash_sheet_48x48.png",
+      "gif": "gifs/Dash_5x.gif"
+    },
+    {
+      "state": "DashRoll",
+      "atlas": "HoHoYee_DashRoll_Smoke",
+      "frames": 12,
+      "fps": 14,
+      "sheet": "sheets_48x48/DashRoll_sheet_48x48.png",
+      "gif": "gifs/DashRoll_5x.gif"
+    },
+    {
+      "state": "Jump",
+      "atlas": "HoHoYee_Jump",
+      "frames": 11,
+      "fps": 10,
+      "sheet": "sheets_48x48/Jump_sheet_48x48.png",
+      "gif": "gifs/Jump_5x.gif"
+    },
+    {
+      "state": "AirJump",
+      "atlas": "HoHoYee_AirJump",
+      "frames": 6,
+      "fps": 12,
+      "sheet": "sheets_48x48/AirJump_sheet_48x48.png",
+      "gif": "gifs/AirJump_5x.gif"
+    },
+    {
+      "state": "FastFall",
+      "atlas": "HoHoYee_FastFall",
+      "frames": 9,
+      "fps": 12,
+      "sheet": "sheets_48x48/FastFall_sheet_48x48.png",
+      "gif": "gifs/FastFall_5x.gif"
+    },
+    {
+      "state": "WallStick",
+      "atlas": "HoHoYee_WallStick",
+      "frames": 6,
+      "fps": 8,
+      "sheet": "sheets_48x48/WallStick_sheet_48x48.png",
+      "gif": "gifs/WallStick_5x.gif"
+    },
+    {
+      "state": "WallJump",
+      "atlas": "HoHoYee_WallJump",
+      "frames": 2,
+      "fps": 10,
+      "sheet": "sheets_48x48/WallJump_sheet_48x48.png",
+      "gif": "gifs/WallJump_5x.gif"
+    },
+    {
+      "state": "WallRunLoop",
+      "atlas": "HoHoYee_WallRunLoop",
+      "frames": 8,
+      "fps": 12,
+      "sheet": "sheets_48x48/WallRunLoop_sheet_48x48.png",
+      "gif": "gifs/WallRunLoop_5x.gif"
+    },
+    {
+      "state": "WallGrabLedge",
+      "atlas": "HoHoYee_WallGrabLedge",
+      "frames": 9,
+      "fps": 10,
+      "sheet": "sheets_48x48/WallGrabLedge_sheet_48x48.png",
+      "gif": "gifs/WallGrabLedge_5x.gif"
+    },
+    {
+      "state": "RopeIdle",
+      "atlas": "HoHoYee_RopeIdle",
+      "frames": 4,
+      "fps": 6,
+      "sheet": "sheets_48x48/RopeIdle_sheet_48x48.png",
+      "gif": "gifs/RopeIdle_5x.gif"
+    },
+    {
+      "state": "RopeClimbUp",
+      "atlas": "HoHoYee_RopeClimbUp",
+      "frames": 5,
+      "fps": 10,
+      "sheet": "sheets_48x48/RopeClimbUp_sheet_48x48.png",
+      "gif": "gifs/RopeClimbUp_5x.gif"
+    },
+    {
+      "state": "RopeClimbDown",
+      "atlas": "HoHoYee_RopeClimbDown",
+      "frames": 4,
+      "fps": 10,
+      "sheet": "sheets_48x48/RopeClimbDown_sheet_48x48.png",
+      "gif": "gifs/RopeClimbDown_5x.gif"
+    },
+    {
+      "state": "Parry_Ground",
+      "atlas": "HoHoYee_Parry_Ground",
+      "frames": 9,
+      "fps": 14,
+      "sheet": "sheets_48x48/Parry_Ground_sheet_48x48.png",
+      "gif": "gifs/Parry_Ground_5x.gif"
+    },
+    {
+      "state": "Parry_Sky",
+      "atlas": "HoHoYee_Parry_Sky",
+      "frames": 5,
+      "fps": 14,
+      "sheet": "sheets_48x48/Parry_Sky_sheet_48x48.png",
+      "gif": "gifs/Parry_Sky_5x.gif"
+    },
+    {
+      "state": "Parry_ABC",
+      "atlas": "HoHoYee_Parry_ABC",
+      "frames": 15,
+      "fps": 14,
+      "sheet": "sheets_48x48/Parry_ABC_sheet_48x48.png",
+      "gif": "gifs/Parry_ABC_5x.gif"
+    },
+    {
+      "state": "ParryCounterPrepare",
+      "atlas": "HoHoYee_ParryCounterPrepare",
+      "frames": 7,
+      "fps": 12,
+      "sheet": "sheets_48x48/ParryCounterPrepare_sheet_48x48.png",
+      "gif": "gifs/ParryCounterPrepare_5x.gif"
+    },
+    {
+      "state": "ParryCounterAttack",
+      "atlas": "HoHoYee_ParryCounterAttack",
+      "frames": 7,
+      "fps": 14,
+      "sheet": "sheets_48x48/ParryCounterAttack_sheet_48x48.png",
+      "gif": "gifs/ParryCounterAttack_5x.gif"
+    },
+    {
+      "state": "WallParry",
+      "atlas": "HoHoYee_WallParry",
+      "frames": 7,
+      "fps": 14,
+      "sheet": "sheets_48x48/WallParry_sheet_48x48.png",
+      "gif": "gifs/WallParry_5x.gif"
+    },
+    {
+      "state": "RopeParry",
+      "atlas": "HoHoYee_RopeParry",
+      "frames": 9,
+      "fps": 14,
+      "sheet": "sheets_48x48/RopeParry_sheet_48x48.png",
+      "gif": "gifs/RopeParry_5x.gif"
+    },
+    {
+      "state": "ParriedKnockBack",
+      "atlas": "HoHoYee_ParriedKnockBack",
+      "frames": 4,
+      "fps": 12,
+      "sheet": "sheets_48x48/ParriedKnockBack_sheet_48x48.png",
+      "gif": "gifs/ParriedKnockBack_5x.gif"
+    },
+    {
+      "state": "AttackABC",
+      "atlas": "HoHoYee_AttackABC",
+      "frames": 29,
+      "fps": 16,
+      "sheet": "sheets_48x48/AttackABC_sheet_48x48.png",
+      "gif": "gifs/AttackABC_5x.gif"
+    },
+    {
+      "state": "AirAttackABC",
+      "atlas": "HoHoYee_AirAttackABC",
+      "frames": 27,
+      "fps": 16,
+      "sheet": "sheets_48x48/AirAttackABC_sheet_48x48.png",
+      "gif": "gifs/AirAttackABC_5x.gif"
+    },
+    {
+      "state": "AttackD",
+      "atlas": "HoHoYee_AttackD",
+      "frames": 11,
+      "fps": 14,
+      "sheet": "sheets_48x48/AttackD_sheet_48x48.png",
+      "gif": "gifs/AttackD_5x.gif"
+    },
+    {
+      "state": "ChargingAttack_Ground",
+      "atlas": "HoHoYee_ChargingAttack_Ground",
+      "frames": 9,
+      "fps": 12,
+      "sheet": "sheets_48x48/ChargingAttack_Ground_sheet_48x48.png",
+      "gif": "gifs/ChargingAttack_Ground_5x.gif"
+    },
+    {
+      "state": "ChargingAttack_Air",
+      "atlas": "HoHoYee_ChargingAttack_Air",
+      "frames": 7,
+      "fps": 12,
+      "sheet": "sheets_48x48/ChargingAttack_Air_sheet_48x48.png",
+      "gif": "gifs/ChargingAttack_Air_5x.gif"
+    },
+    {
+      "state": "FooAttackInitDash",
+      "atlas": "HoHoYee_FooAttackInitDash",
+      "frames": 5,
+      "fps": 14,
+      "sheet": "sheets_48x48/FooAttackInitDash_sheet_48x48.png",
+      "gif": "gifs/FooAttackInitDash_5x.gif"
+    },
+    {
+      "state": "FooAttack",
+      "atlas": "HoHoYee_FooAttack",
+      "frames": 9,
+      "fps": 14,
+      "sheet": "sheets_48x48/FooAttack_sheet_48x48.png",
+      "gif": "gifs/FooAttack_5x.gif"
+    },
+    {
+      "state": "FooAttackHit",
+      "atlas": "HoHoYee_FooAttacHit",
+      "frames": 7,
+      "fps": 14,
+      "sheet": "sheets_48x48/FooAttackHit_sheet_48x48.png",
+      "gif": "gifs/FooAttackHit_5x.gif"
+    },
+    {
+      "state": "ShootArrow",
+      "atlas": "HoHoYee_ShootArrow",
+      "frames": 15,
+      "fps": 12,
+      "sheet": "sheets_48x48/ShootArrow_sheet_48x48.png",
+      "gif": "gifs/ShootArrow_5x.gif"
+    },
+    {
+      "state": "JumpKick",
+      "atlas": "HoHoYee_JumpKick",
+      "frames": 8,
+      "fps": 14,
+      "sheet": "sheets_48x48/JumpKick_sheet_48x48.png",
+      "gif": "gifs/JumpKick_5x.gif"
+    },
+    {
+      "state": "WallAttack",
+      "atlas": "HoHoYee_WallAttack",
+      "frames": 17,
+      "fps": 14,
+      "sheet": "sheets_48x48/WallAttack_sheet_48x48.png",
+      "gif": "gifs/WallAttack_5x.gif"
+    },
+    {
+      "state": "Heal_Treatment",
+      "atlas": "HoHoYee_Treatment",
+      "frames": 13,
+      "fps": 10,
+      "sheet": "sheets_48x48/Heal_Treatment_sheet_48x48.png",
+      "gif": "gifs/Heal_Treatment_5x.gif"
+    },
+    {
+      "state": "Hurt",
+      "atlas": "HoHoYee_Hurt_V2",
+      "frames": 2,
+      "fps": 10,
+      "sheet": "sheets_48x48/Hurt_sheet_48x48.png",
+      "gif": "gifs/Hurt_5x.gif"
+    },
+    {
+      "state": "Hurt_AirKnockBack",
+      "atlas": "HoHoYee_Hurt_AirKnockBack",
+      "frames": 4,
+      "fps": 10,
+      "sheet": "sheets_48x48/Hurt_AirKnockBack_sheet_48x48.png",
+      "gif": "gifs/Hurt_AirKnockBack_5x.gif"
+    },
+    {
+      "state": "BigHurt_Backflip",
+      "atlas": "HoHoYee_BigHurt_Backflip",
+      "frames": 11,
+      "fps": 12,
+      "sheet": "sheets_48x48/BigHurt_Backflip_sheet_48x48.png",
+      "gif": "gifs/BigHurt_Backflip_5x.gif"
+    },
+    {
+      "state": "Die",
+      "atlas": "HoHoYee_Die",
+      "frames": 20,
+      "fps": 10,
+      "sheet": "sheets_48x48/Die_sheet_48x48.png",
+      "gif": "gifs/Die_5x.gif"
+    },
+    {
+      "state": "DieBoom",
+      "atlas": "HoHoYee_DieBoom",
+      "frames": 4,
+      "fps": 10,
+      "sheet": "sheets_48x48/DieBoom_sheet_48x48.png",
+      "gif": "gifs/DieBoom_5x.gif"
+    }
+  ]
+}

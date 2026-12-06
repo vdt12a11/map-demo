@@ -1,0 +1,57 @@
+{
+  "enemy": "gunboy",
+  "frame_size": [
+    56,
+    56
+  ],
+  "states": [
+    {
+      "state": "Idle",
+      "atlas": "StealthGameMonster_GunBoy_idle",
+      "frames": 6,
+      "fps": 10,
+      "sheet": "Idle_sheet.png",
+      "normal": "normals/Idle_normal.png"
+    },
+    {
+      "state": "Walk",
+      "atlas": "StealthGameMonster_GunBoy_Walking",
+      "frames": 8,
+      "fps": 12,
+      "sheet": "Walk_sheet.png",
+      "normal": "normals/Walk_normal.png"
+    },
+    {
+      "state": "Run",
+      "atlas": "StealthGameMonster_GunBoy_Run",
+      "frames": 8,
+      "fps": 14,
+      "sheet": "Run_sheet.png",
+      "normal": "normals/Run_normal.png"
+    },
+    {
+      "state": "Shoot",
+      "atlas": "StealthGameMonster_GunBoy_ShooAttack",
+      "frames": 6,
+      "fps": 14,
+      "sheet": "Shoot_sheet.png",
+      "normal": "normals/Shoot_normal.png"
+    },
+    {
+      "state": "Melee",
+      "atlas": "StealthGameMonster_GunBoy_ForwardAttack",
+      "frames": 6,
+      "fps": 14,
+      "sheet": "Melee_sheet.png",
+      "normal": "normals/Melee_normal.png"
+    },
+    {
+      "state": "Hurt",
+      "atlas": "StealthGameMonster_GunBoy_hurt",
+      "frames": 2,
+      "fps": 12,
+      "sheet": "Hurt_sheet.png",
+      "normal": "normals/Hurt_normal.png"
+    }
+  ]
+}

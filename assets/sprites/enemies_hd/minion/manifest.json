@@ -1,0 +1,52 @@
+{
+  "enemy": "minion",
+  "frame_size": [
+    224,
+    224
+  ],
+  "hd_scale_in_game": 0.25,
+  "states": [
+    {
+      "state": "Idle",
+      "atlas": "StealthGameMonster_Minion_idle",
+      "frames": 6,
+      "fps": 10,
+      "sheet": "Idle_sheet.png"
+    },
+    {
+      "state": "Walk",
+      "atlas": "StealthGameMonster_Minion_Walking",
+      "frames": 8,
+      "fps": 12,
+      "sheet": "Walk_sheet.png"
+    },
+    {
+      "state": "Attack",
+      "atlas": "StealthGameMonster_Minion_ForwardAttack",
+      "frames": 13,
+      "fps": 16,
+      "sheet": "Attack_sheet.png"
+    },
+    {
+      "state": "Parry",
+      "atlas": "StealthGameMonster_Minion_Parry",
+      "frames": 10,
+      "fps": 12,
+      "sheet": "Parry_sheet.png"
+    },
+    {
+      "state": "Stun",
+      "atlas": "StealthGameMonster_Minion_FooStun",
+      "frames": 5,
+      "fps": 10,
+      "sheet": "Stun_sheet.png"
+    },
+    {
+      "state": "Hurt",
+      "atlas": "StealthGameMonster_Minion_BigHurt",
+      "frames": 4,
+      "fps": 12,
+      "sheet": "Hurt_sheet.png"
+    }
+  ]
+}

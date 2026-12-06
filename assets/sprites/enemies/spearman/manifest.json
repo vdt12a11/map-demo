@@ -1,0 +1,57 @@
+{
+  "enemy": "spearman",
+  "frame_size": [
+    72,
+    56
+  ],
+  "states": [
+    {
+      "state": "Idle",
+      "atlas": "StealthGameMonster_SpearMan_idle",
+      "frames": 1,
+      "fps": 8,
+      "sheet": "Idle_sheet.png",
+      "normal": "normals/Idle_normal.png"
+    },
+    {
+      "state": "Walk",
+      "atlas": "StealthGameMonster_SpearMan_walk",
+      "frames": 8,
+      "fps": 12,
+      "sheet": "Walk_sheet.png",
+      "normal": "normals/Walk_normal.png"
+    },
+    {
+      "state": "Attack",
+      "atlas": "StealthGameMonster_Spearman_ForwardAttack",
+      "frames": 12,
+      "fps": 16,
+      "sheet": "Attack_sheet.png",
+      "normal": "normals/Attack_normal.png"
+    },
+    {
+      "state": "Roll",
+      "atlas": "StealthGameMonster_Spearman_RollThrough",
+      "frames": 8,
+      "fps": 14,
+      "sheet": "Roll_sheet.png",
+      "normal": "normals/Roll_normal.png"
+    },
+    {
+      "state": "Hurt",
+      "atlas": "StealthGameMonster_SpearMan_hurt",
+      "frames": 2,
+      "fps": 12,
+      "sheet": "Hurt_sheet.png",
+      "normal": "normals/Hurt_normal.png"
+    },
+    {
+      "state": "BigHurt",
+      "atlas": "StealthGameMonster_Spearman_BigHurt",
+      "frames": 5,
+      "fps": 12,
+      "sheet": "BigHurt_sheet.png",
+      "normal": "normals/BigHurt_normal.png"
+    }
+  ]
+}
